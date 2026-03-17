@@ -1,0 +1,12 @@
+﻿.vs/
+bin/
+obj/
+.vscode
+.env
+appsettings.json
+appsettings.development.json
+node_modules/
+./node_modules
+environments/  
+/frontend/dist
+ 
